@@ -42,7 +42,7 @@ int main() {
         printf("%d ", arr[i]);
     }
 
-    free(arr);   // caller frees memory here
+   // free(arr);   // caller frees memory here
 
     return 0;
 }
